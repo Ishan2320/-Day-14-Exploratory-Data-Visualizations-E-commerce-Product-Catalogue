@@ -1,0 +1,15 @@
+data:
+  num_records: 10000
+  random_seed: 42
+  numeric_cols:
+    - price
+    - rating
+    - stock
+    - discount_pct
+
+visualization:
+  output_dir: outputs/charts
+  dpi: 150
+  figure_width: 10
+  figure_height: 6
+  color_palette: viridis
